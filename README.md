@@ -7,6 +7,9 @@ An AI-powered Q&A tool that helps prospective international students get quick, 
 
 ---
 
+**Live Demo:** [Study Abroad AI Assistant on Streamlit](https://streamlit.app)
+
+
 ## Table of Contents
 
 - [Overview](#overview)
